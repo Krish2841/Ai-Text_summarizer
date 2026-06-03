@@ -1,0 +1,12 @@
+# Backend
+ai-summarizer-backend/venv/
+ai-summarizer-backend/__pycache__/
+ai-summarizer-backend/.env
+
+# Frontend
+ai-summarizer-frontend/node_modules/
+ai-summarizer-frontend/.next/
+ai-summarizer-frontend/.env.local
+
+# General
+*.pyc
